@@ -1,13 +1,13 @@
 import React from 'react'
 import "./Footer.css"
-import logo from "../../assests/logo.png"
+
 
 const Footer = () => {
   return (
     <div className="signlang__footer section__padding">
       <div className="signlang__footer-links">
         <div className="signlang__footer-links_logo">
-          <img src={logo} alt="signify_logo" />
+          
           <p>Signify <br /> All Rights Reserved</p>
         </div>
         <div className="signlang__footer-links_div">
@@ -25,9 +25,9 @@ const Footer = () => {
         </div>
         <div className="signlang__footer-links_div">
           <h4>Get in touch</h4>
-          <p>Crechterwoord K12 182 DK Alknjkcb</p>
-          <p>085-132567</p>
-          <p>info@payme.net</p>
+          <p>Shaurya Gupta</p>
+          
+          <p>shaurya0264@gmail.com</p>
         </div>
       </div>
 

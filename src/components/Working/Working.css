@@ -1,95 +1,46 @@
 .signlang_working {
     display: flex;
-    flex-direction: row;
-    align-items: center;
-    padding: 4rem 6rem;
-}
+    gap: var(--spacing-3xl);}
 
 .signlang_working-img {
     display: flex;
     flex: 1;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
-    margin-right: 4rem;
-    position: relative;
-}
-
-.signlang_working-img::before {
-    content: '';
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    background: var(--gradient-bar);
-    filter: blur(40px);
-    opacity: 0.2;
-    z-index: -1;
-    border-radius: 50%;
 }
 
 .signlang_working-img img {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-    transition: transform 0.3s ease;
-}
-
-.signlang_working-img img:hover {
-    transform: scale(1.02);
-}
+    width: 90%;
+    height: 90%;
+    border-radius: 8px;
+    border: 1px solid var(--color-border);}
 
 .signlang_working-content {
     display: flex;
     flex: 1;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: flex-start;
-}
-
-.signlang_working-content h1 {
-    font-size: 34px;
-    line-height: 45px;
-    font-weight: 800;
-    font-family: var(--font-heading);
-    margin-bottom: 2rem;
-    background: var(--gradient-text);
-    background-clip: text;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
 }
 
 .signlang_working-content p {
     font-family: var(--font-family);
-    font-size: 16px;
-    line-height: 30px;
+    font-size: var(--text-base);
+    line-height: 1.8;
     text-align: justify;
-    color: var(--color-text);
-    margin-bottom: 2rem;
-}
+    color: var(--color-text-secondary);
+    margin-top: var(--spacing-xl);
+    margin-bottom: var(--spacing-4xl);}
 
 @media screen and (max-width: 950px) {
     .signlang_working {
         flex-direction: column;
-        padding: 4rem;
     }
 
     .signlang_working-img {
-        margin: 0 0 2rem 0;
+        margin: var(--spacing-lg) 0;
     }
 
     .signlang_working-content {
-        margin-top: 2rem;
-    }
-}
-
-@media screen and (max-width: 550px) {
-    .signlang_working {
-        padding: 4rem 2rem;
-    }
-
-    .signlang_working-content h1 {
-        font-size: 28px;
-        line-height: 38px;
-    }
+        margin-top: var(--spacing-xl);    }
 }

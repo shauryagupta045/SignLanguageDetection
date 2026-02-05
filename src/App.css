@@ -7,125 +7,92 @@
 
 body {
   background: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-family);
 }
 
 html::-webkit-scrollbar {
-  width: 0.6vw;
+  width: 8px;
 }
 
 html::-webkit-scrollbar-thumb {
-  background-color: var(--color-subtext);
-  border-radius: 70vw;
+  background-color: var(--color-border);
+  border-radius: 4px;
 }
 
 html::-webkit-scrollbar-track {
-  height: 20px;
+  background-color: var(--color-bg);
 }
-
-
 a {
   color: unset;
   text-decoration: none;
 }
 
-
-.gradient__bg {
-  background: -moz-radial-gradient(
-    circle at 3% 25%,
-    rgb(2, 66, 134) 0%,
-    rgba(4, 12, 24, 1) 25%
-  );
-
-  /* safari 5.1+,chrome 10+ */
-  background: -webkit-radial-gradient(
-    circle at 3% 25%,
-    rgba(0, 40, 83, 1) 0%,
-    rgba(4, 12, 24, 1) 25%
-  );
-
-  /* opera 11.10+ */
-  background: -o-radial-gradient(
-    circle at 3% 25%,
-    rgba(0, 40, 83, 1) 0%,
-    rgba(4, 12, 24, 1) 25%
-  );
-
-  /* ie 10+ */
-  background: -ms-radial-gradient(
-    circle at 3% 25%,
-    rgba(0, 40, 83, 1) 0%,
-    rgba(4, 12, 24, 1) 25%
-  );
-
-  /* global 92%+ browsers support */
-  background: radial-gradient(
-    circle at 3% 25%,
-    rgba(0, 40, 83, 1) 0%,
-    rgba(4, 12, 24, 1) 25%
-  );
+/* Layout System */
+.container-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-2xl);
+  width: 100%;
 }
 
-.gradient__text {
-  background: var(--gradient-text);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+.section {
+  padding: var(--spacing-4xl) 0;
 }
 
 .section__padding {
-  padding: 4rem 6rem;
+  padding: var(--spacing-4xl) var(--spacing-4xl);
 }
 
 .section__margin {
-  margin: 4rem 6rem;
+  margin: var(--spacing-4xl) var(--spacing-4xl);
 }
 
-.scale-up-center {
-  -webkit-animation: scale-up-center 0.4s cubic-bezier(0.39, 0.575, 0.565, 1)
-    both;
-  animation: scale-up-center 0.4s cubic-bezier(0.39, 0.575, 0.565, 1) both;
+/* Subtle fade-in animation for initial page load only */
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
 }
 
-@-webkit-keyframes scale-up-center {
-  0% {
-    -webkit-transform: scale(0.5);
-    transform: scale(0.5);
+@keyframes fadeIn {
+  from {
+    opacity: 0;
   }
-  100% {
-    -webkit-transform: scale(1);
-    transform: scale(1);
+
+  to {
+    opacity: 1;
   }
 }
 
-@keyframes scale-up-center {
-  0% {
-    -webkit-transform: scale(0.5);
-    transform: scale(0.5);
-  }
-  100% {
-    -webkit-transform: scale(1);
-    transform: scale(1);
+/* Responsive adjustments */
+@media screen and (max-width: 1024px) {
+  .container-main {
+    padding: 0 var(--spacing-xl);
   }
 }
 
-
-
-@media screen and (max-width: 700px) {
+@media screen and (max-width: 768px) {
   .section__padding {
-    padding: 4rem;
+    padding: var(--spacing-3xl) var(--spacing-xl);
   }
 
   .section__margin {
-    margin: 4rem;
+    margin: var(--spacing-3xl) var(--spacing-xl);
   }
+
+  .container-main {
+    padding: 0 var(--spacing-lg);  }
 }
 
 @media screen and (max-width: 550px) {
   .section__padding {
-    padding: 4rem 2rem;
+    padding: var(--spacing-2xl) var(--spacing-lg);
   }
 
   .section__margin {
-    margin: 4rem 2rem;
+    margin: var(--spacing-2xl) var(--spacing-lg);
+  }
+
+  .container-main {
+    padding: 0 var(--spacing-md);
   }
 }
