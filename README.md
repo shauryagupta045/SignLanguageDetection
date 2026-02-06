@@ -1,14 +1,14 @@
-# **Sign Language Recognition for Deaf and Dumb**
+# **Sign Language  Detection  for Deaf and Dumb**
 
-- Our sign language recognition project involved creating a custom dataset, preprocessing images, training a model, integrating with React, and hosting with Firebase. 
+- Our sign language detection project involved creating a custom dataset, preprocessing images, training a model, integrating with React, and hosting with Firebase. 
 
-- The result is a real-time sign language recognition application that recognizes a variety of sign language gestures.
+- The result is a real-time sign language detection  application that recognizes a variety of sign language gestures.
 
 - Our Model is trained for 26 alphabets and 16 words of ASL and which are commonly used in general communication.
 
 ## Features
 
-- Real-Time Recognition
+- Real-Time Detection
 
 - Easy-to-Use Interface
 
